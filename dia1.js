@@ -1,0 +1,13 @@
+const nome = "Deca";
+const experienciaAnterior = "Mecânica Automotiva";
+const objetivo = "Desenvolvedor Full Stack";
+const horasPorDia = 5;
+const diasPorSemana = 5; 
+const totalHorasSemana = horasPorDia * diasPorSemana;
+console.log("=== INÍCIO DA JORNADA ===");
+console.log("Aluno:", nome);
+console.log("De:", experienciaAnterior, "para", objetivo);
+console.log("Meta semanal:", totalHorasSemana, "horas");
+const semanaDeEstudo = 24;
+const totalDeHorasPeriodo = totalHorasSemana * semanaDeEstudo;
+console.log("total de horas no periodo de ", semanaDeEstudo, "semanas:", totalDeHorasPeriodo, "horas");
